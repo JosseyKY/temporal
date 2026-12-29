@@ -1,0 +1,708 @@
+{
+  "app": "LUEGO.",
+  "total": 117,
+  "recursos": [
+    {
+      "id": "nuevo-comienzo-s01",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-01.png"
+    },
+    {
+      "id": "nuevo-comienzo-s02",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-02.png"
+    },
+    {
+      "id": "nuevo-comienzo-s03",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-03.png"
+    },
+    {
+      "id": "nuevo-comienzo-s04",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-04.png"
+    },
+    {
+      "id": "nuevo-comienzo-s05",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-05.png"
+    },
+    {
+      "id": "nuevo-comienzo-s06",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-06.png"
+    },
+    {
+      "id": "nuevo-comienzo-s07",
+      "tipo": "mision",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/mision-07.png"
+    },
+    {
+      "id": "nuevo-comienzo-final",
+      "tipo": "recompensa-final",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/recompensa-final.png"
+    },
+    {
+      "id": "nuevo-comienzo-portada",
+      "tipo": "portada",
+      "event_id": "nuevo-comienzo",
+      "archivo": "eventos/nuevo-comienzo/portada.png"
+    },
+    {
+      "id": "san-valentin-s01",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-01.png"
+    },
+    {
+      "id": "san-valentin-s02",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-02.png"
+    },
+    {
+      "id": "san-valentin-s03",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-03.png"
+    },
+    {
+      "id": "san-valentin-s04",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-04.png"
+    },
+    {
+      "id": "san-valentin-s05",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-05.png"
+    },
+    {
+      "id": "san-valentin-s06",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-06.png"
+    },
+    {
+      "id": "san-valentin-s07",
+      "tipo": "mision",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/mision-07.png"
+    },
+    {
+      "id": "san-valentin-final",
+      "tipo": "recompensa-final",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/recompensa-final.png"
+    },
+    {
+      "id": "san-valentin-portada",
+      "tipo": "portada",
+      "event_id": "san-valentin",
+      "archivo": "eventos/san-valentin/portada.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s01",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-01.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s02",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-02.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s03",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-03.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s04",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-04.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s05",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-05.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s06",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-06.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-s07",
+      "tipo": "mision",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/mision-07.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-final",
+      "tipo": "recompensa-final",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/recompensa-final.png"
+    },
+    {
+      "id": "mes-de-las-mujeres-portada",
+      "tipo": "portada",
+      "event_id": "mes-de-las-mujeres",
+      "archivo": "eventos/mes-de-las-mujeres/portada.png"
+    },
+    {
+      "id": "pequeno-planeta-s01",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-01.png"
+    },
+    {
+      "id": "pequeno-planeta-s02",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-02.png"
+    },
+    {
+      "id": "pequeno-planeta-s03",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-03.png"
+    },
+    {
+      "id": "pequeno-planeta-s04",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-04.png"
+    },
+    {
+      "id": "pequeno-planeta-s05",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-05.png"
+    },
+    {
+      "id": "pequeno-planeta-s06",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-06.png"
+    },
+    {
+      "id": "pequeno-planeta-s07",
+      "tipo": "mision",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/mision-07.png"
+    },
+    {
+      "id": "pequeno-planeta-final",
+      "tipo": "recompensa-final",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/recompensa-final.png"
+    },
+    {
+      "id": "pequeno-planeta-portada",
+      "tipo": "portada",
+      "event_id": "pequeno-planeta",
+      "archivo": "eventos/pequeno-planeta/portada.png"
+    },
+    {
+      "id": "dia-del-libro-s01",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-01.png"
+    },
+    {
+      "id": "dia-del-libro-s02",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-02.png"
+    },
+    {
+      "id": "dia-del-libro-s03",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-03.png"
+    },
+    {
+      "id": "dia-del-libro-s04",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-04.png"
+    },
+    {
+      "id": "dia-del-libro-s05",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-05.png"
+    },
+    {
+      "id": "dia-del-libro-s06",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-06.png"
+    },
+    {
+      "id": "dia-del-libro-s07",
+      "tipo": "mision",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/mision-07.png"
+    },
+    {
+      "id": "dia-del-libro-final",
+      "tipo": "recompensa-final",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/recompensa-final.png"
+    },
+    {
+      "id": "dia-del-libro-portada",
+      "tipo": "portada",
+      "event_id": "dia-del-libro",
+      "archivo": "eventos/dia-del-libro/portada.png"
+    },
+    {
+      "id": "dia-de-las-madres-s01",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-01.png"
+    },
+    {
+      "id": "dia-de-las-madres-s02",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-02.png"
+    },
+    {
+      "id": "dia-de-las-madres-s03",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-03.png"
+    },
+    {
+      "id": "dia-de-las-madres-s04",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-04.png"
+    },
+    {
+      "id": "dia-de-las-madres-s05",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-05.png"
+    },
+    {
+      "id": "dia-de-las-madres-s06",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-06.png"
+    },
+    {
+      "id": "dia-de-las-madres-s07",
+      "tipo": "mision",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/mision-07.png"
+    },
+    {
+      "id": "dia-de-las-madres-final",
+      "tipo": "recompensa-final",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/recompensa-final.png"
+    },
+    {
+      "id": "dia-de-las-madres-portada",
+      "tipo": "portada",
+      "event_id": "dia-de-las-madres",
+      "archivo": "eventos/dia-de-las-madres/portada.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s01",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-01.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s02",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-02.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s03",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-03.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s04",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-04.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s05",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-05.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s06",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-06.png"
+    },
+    {
+      "id": "sal-de-la-rutina-s07",
+      "tipo": "mision",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/mision-07.png"
+    },
+    {
+      "id": "sal-de-la-rutina-final",
+      "tipo": "recompensa-final",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/recompensa-final.png"
+    },
+    {
+      "id": "sal-de-la-rutina-portada",
+      "tipo": "portada",
+      "event_id": "sal-de-la-rutina",
+      "archivo": "eventos/sal-de-la-rutina/portada.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s01",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-01.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s02",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-02.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s03",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-03.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s04",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-04.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s05",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-05.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s06",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-06.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-s07",
+      "tipo": "mision",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/mision-07.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-final",
+      "tipo": "recompensa-final",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/recompensa-final.png"
+    },
+    {
+      "id": "mes-de-las-aventuras-portada",
+      "tipo": "portada",
+      "event_id": "mes-de-las-aventuras",
+      "archivo": "eventos/mes-de-las-aventuras/portada.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s01",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-01.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s02",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-02.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s03",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-03.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s04",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-04.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s05",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-05.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s06",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-06.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-s07",
+      "tipo": "mision",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/mision-07.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-final",
+      "tipo": "recompensa-final",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/recompensa-final.png"
+    },
+    {
+      "id": "mes-de-la-creatividad-portada",
+      "tipo": "portada",
+      "event_id": "mes-de-la-creatividad",
+      "archivo": "eventos/mes-de-la-creatividad/portada.png"
+    },
+    {
+      "id": "amor-y-amistad-s01",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-01.png"
+    },
+    {
+      "id": "amor-y-amistad-s02",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-02.png"
+    },
+    {
+      "id": "amor-y-amistad-s03",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-03.png"
+    },
+    {
+      "id": "amor-y-amistad-s04",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-04.png"
+    },
+    {
+      "id": "amor-y-amistad-s05",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-05.png"
+    },
+    {
+      "id": "amor-y-amistad-s06",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-06.png"
+    },
+    {
+      "id": "amor-y-amistad-s07",
+      "tipo": "mision",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/mision-07.png"
+    },
+    {
+      "id": "amor-y-amistad-final",
+      "tipo": "recompensa-final",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/recompensa-final.png"
+    },
+    {
+      "id": "amor-y-amistad-portada",
+      "tipo": "portada",
+      "event_id": "amor-y-amistad",
+      "archivo": "eventos/amor-y-amistad/portada.png"
+    },
+    {
+      "id": "halloween-s01",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-01.png"
+    },
+    {
+      "id": "halloween-s02",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-02.png"
+    },
+    {
+      "id": "halloween-s03",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-03.png"
+    },
+    {
+      "id": "halloween-s04",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-04.png"
+    },
+    {
+      "id": "halloween-s05",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-05.png"
+    },
+    {
+      "id": "halloween-s06",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-06.png"
+    },
+    {
+      "id": "halloween-s07",
+      "tipo": "mision",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/mision-07.png"
+    },
+    {
+      "id": "halloween-final",
+      "tipo": "recompensa-final",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/recompensa-final.png"
+    },
+    {
+      "id": "halloween-portada",
+      "tipo": "portada",
+      "event_id": "halloween",
+      "archivo": "eventos/halloween/portada.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s01",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-01.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s02",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-02.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s03",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-03.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s04",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-04.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s05",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-05.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s06",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-06.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-s07",
+      "tipo": "mision",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/mision-07.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-final",
+      "tipo": "recompensa-final",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/recompensa-final.png"
+    },
+    {
+      "id": "antes-de-cerrar-el-ano-portada",
+      "tipo": "portada",
+      "event_id": "antes-de-cerrar-el-ano",
+      "archivo": "eventos/antes-de-cerrar-el-ano/portada.png"
+    },
+    {
+      "id": "navidad-s01",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-01.png"
+    },
+    {
+      "id": "navidad-s02",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-02.png"
+    },
+    {
+      "id": "navidad-s03",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-03.png"
+    },
+    {
+      "id": "navidad-s04",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-04.png"
+    },
+    {
+      "id": "navidad-s05",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-05.png"
+    },
+    {
+      "id": "navidad-s06",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-06.png"
+    },
+    {
+      "id": "navidad-s07",
+      "tipo": "mision",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/mision-07.png"
+    },
+    {
+      "id": "navidad-final",
+      "tipo": "recompensa-final",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/recompensa-final.png"
+    },
+    {
+      "id": "navidad-portada",
+      "tipo": "portada",
+      "event_id": "navidad",
+      "archivo": "eventos/navidad/portada.png"
+    }
+  ]
+}

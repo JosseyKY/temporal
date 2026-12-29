@@ -1,0 +1,1731 @@
+[
+  {
+    "id": "nuevo-comienzo-m01",
+    "event_id": "nuevo-comienzo",
+    "order": 1,
+    "title": "Página cero",
+    "description": "Mirar dónde estás antes de decidir a dónde vas.",
+    "instructions": "Toma una foto de algo que represente cómo llegas a este año y escribe tres líneas sobre por qué lo elegiste.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 0
+    },
+    "sticker_id": "nuevo-comienzo-s01",
+    "welcome_message": "El año apenas abre los ojos. Tú también puedes ir despacio.",
+    "completion_message": "Ya hay un punto de partida. No tenía que ser perfecto.",
+    "alternative": "Si no puedes tomar una foto, dibuja el objeto o descríbelo."
+  },
+  {
+    "id": "nuevo-comienzo-m02",
+    "event_id": "nuevo-comienzo",
+    "order": 2,
+    "title": "Intención de bolsillo",
+    "description": "Elegir una intención tan pequeña que quepa en un día cualquiera.",
+    "instructions": "Escribe una intención para este año en menos de diez palabras y anota un momento concreto en que podrías vivirla.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 8,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 1
+    },
+    "sticker_id": "nuevo-comienzo-s02",
+    "welcome_message": "Nada de listas de doce propósitos. Hoy basta uno, y pequeñito.",
+    "completion_message": "Tu intención ya cabe en el bolsillo. Llévala sin apretarla.",
+    "alternative": "Si no quieres mirar tan lejos, escribe una intención para esta semana."
+  },
+  {
+    "id": "nuevo-comienzo-m03",
+    "event_id": "nuevo-comienzo",
+    "order": 3,
+    "title": "Cápsula de enero",
+    "description": "Guardar un retrato del presente para tu yo de más adelante.",
+    "instructions": "Reúne tres objetos que hablen de tu vida de hoy, fotografíalos juntos y cuenta qué dice cada uno.",
+    "category": "creatividad",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 2
+    },
+    "sticker_id": "nuevo-comienzo-s03",
+    "welcome_message": "Lo que hoy te parece obvio, después será un tesoro.",
+    "completion_message": "Cápsula cerrada. Tu yo del futuro te debe una.",
+    "alternative": "Puedes hacer una lista ilustrada de los tres objetos."
+  },
+  {
+    "id": "nuevo-comienzo-m04",
+    "event_id": "nuevo-comienzo",
+    "order": 4,
+    "title": "Un lugar sin estrenar",
+    "description": "Descubrir que incluso lo conocido tiene rincones nuevos.",
+    "instructions": "Busca en tu casa o en un recorrido habitual un rincón en el que nunca te hayas detenido y anota tres detalles.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 3
+    },
+    "sticker_id": "nuevo-comienzo-s04",
+    "welcome_message": "Hay sitios que llevan años esperando que los mires.",
+    "completion_message": "Ese rincón ya no es invisible.",
+    "alternative": "Si no puedes moverte, observa un sector distinto desde una ventana o en una foto antigua."
+  },
+  {
+    "id": "nuevo-comienzo-m05",
+    "event_id": "nuevo-comienzo",
+    "order": 5,
+    "title": "Primer saludo",
+    "description": "Comenzar el año con un gesto sencillo hacia alguien.",
+    "instructions": "Saluda con intención a una persona con la que te sientas a gusto y pregúntale algo que de verdad quieras saber.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 4
+    },
+    "sticker_id": "nuevo-comienzo-s05",
+    "welcome_message": "Un año también empieza con un «hola» bien dicho.",
+    "completion_message": "Abriste una conversación. Lo que salga de ahí es ganancia.",
+    "alternative": "Escribe el saludo y la pregunta en privado, sin enviarlos."
+  },
+  {
+    "id": "nuevo-comienzo-m06",
+    "event_id": "nuevo-comienzo",
+    "order": 6,
+    "title": "Lo que sí quiero repetir",
+    "description": "Rescatar lo bueno del año pasado antes de buscar cosas nuevas.",
+    "instructions": "Escribe sobre un momento reciente que te gustaría volver a vivir y qué lo hizo especial.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 5
+    },
+    "sticker_id": "nuevo-comienzo-s06",
+    "welcome_message": "No todo tiene que ser nuevo. Algunas cosas merecen regresar.",
+    "completion_message": "Quedó marcado como algo que vale la pena repetir.",
+    "alternative": "Si cuesta recordar uno, describe una pequeña comodidad que agradeces."
+  },
+  {
+    "id": "nuevo-comienzo-m07",
+    "event_id": "nuevo-comienzo",
+    "order": 7,
+    "title": "Mapa de posibles",
+    "description": "Imaginar caminos sin comprometerte con ninguno.",
+    "instructions": "Dibuja un mapa con cinco cosas que te daría curiosidad probar este año, unidas por caminos inventados.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 6
+    },
+    "sticker_id": "nuevo-comienzo-s07",
+    "welcome_message": "Hoy se permite soñar sin fecha de entrega.",
+    "completion_message": "Tienes un mapa sin obligaciones. Puedes perderte en él.",
+    "alternative": "Haz el mapa solo con palabras y flechas."
+  },
+  {
+    "id": "san-valentin-m01",
+    "event_id": "san-valentin",
+    "order": 1,
+    "title": "Carta a quien aguanta",
+    "description": "Reconocerte con la amabilidad que le darías a alguien querido.",
+    "instructions": "Escríbete una nota breve agradeciéndote algo que sostuviste en los últimos meses.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 0
+    },
+    "sticker_id": "san-valentin-s01",
+    "welcome_message": "Hay alguien que ha estado contigo en todas. Adivina quién.",
+    "completion_message": "Te lo dijiste. Eso también es cariño.",
+    "alternative": "Si hablarte en primera persona incomoda, escribe como lo haría un personaje amable."
+  },
+  {
+    "id": "san-valentin-m02",
+    "event_id": "san-valentin",
+    "order": 2,
+    "title": "Gracias sin motivo",
+    "description": "Decir algo bueno sin esperar una ocasión.",
+    "instructions": "Envía o di a alguien una cosa concreta que aprecias de esa persona.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 5,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 1
+    },
+    "sticker_id": "san-valentin-s02",
+    "welcome_message": "Lo bonito que piensas no sirve de mucho guardado.",
+    "completion_message": "Un gesto salió a caminar.",
+    "alternative": "Escríbelo en privado si no quieres o no puedes compartirlo."
+  },
+  {
+    "id": "san-valentin-m03",
+    "event_id": "san-valentin",
+    "order": 3,
+    "title": "Banda sonora querida",
+    "description": "Unir música y cariño en un recuerdo propio.",
+    "instructions": "Elige tres canciones que te recuerden a personas, lugares o momentos queridos y escribe qué guarda cada una.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 2
+    },
+    "sticker_id": "san-valentin-s03",
+    "welcome_message": "Hay canciones que saben nombres.",
+    "completion_message": "Tu lista ya tiene memoria.",
+    "alternative": "Sin música a mano, elige tres sonidos que te traigan cariño."
+  },
+  {
+    "id": "san-valentin-m04",
+    "event_id": "san-valentin",
+    "order": 4,
+    "title": "Cariño de barrio",
+    "description": "Notar los cuidados silenciosos que hay alrededor.",
+    "instructions": "Observa una señal de que alguien cuida un espacio: una matera, un arreglo, un rincón limpio. Regístralo sin fotografiar personas.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 3
+    },
+    "sticker_id": "san-valentin-s04",
+    "welcome_message": "El afecto también deja huellas en las aceras y en los pasillos.",
+    "completion_message": "Viste un cuidado que casi nadie agradece.",
+    "alternative": "Busca esa señal dentro de tu casa."
+  },
+  {
+    "id": "san-valentin-m05",
+    "event_id": "san-valentin",
+    "order": 5,
+    "title": "Cita contigo",
+    "description": "Regalarte un rato sin tener que ser útil.",
+    "instructions": "Aparta veinte minutos para algo que disfrutes y que no cueste dinero. Después cuenta cómo se sintió.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 4
+    },
+    "sticker_id": "san-valentin-s05",
+    "welcome_message": "Tienes una invitación. No hace falta arreglarse.",
+    "completion_message": "Cumpliste la cita. Fue buena idea ir.",
+    "alternative": "Si tienes poco tiempo, bastan cinco minutos."
+  },
+  {
+    "id": "san-valentin-m06",
+    "event_id": "san-valentin",
+    "order": 6,
+    "title": "Te acuerdas de esto",
+    "description": "Compartir un recuerdo que conecta.",
+    "instructions": "Cuéntale a alguien de confianza un recuerdo agradable que compartan y pregúntale qué recuerda.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 5
+    },
+    "sticker_id": "san-valentin-s06",
+    "welcome_message": "Dos memorias del mismo día casi nunca coinciden.",
+    "completion_message": "Ese momento ahora tiene más detalles.",
+    "alternative": "Escribe el recuerdo y cómo crees que lo contaría la otra persona."
+  },
+  {
+    "id": "san-valentin-m07",
+    "event_id": "san-valentin",
+    "order": 7,
+    "title": "Gesto de papel",
+    "description": "Crear un detalle con lo que ya tienes.",
+    "instructions": "Haz con papel reciclado una figura, una tarjeta o un separador. Puedes regalarlo o quedártelo.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 6
+    },
+    "sticker_id": "san-valentin-s07",
+    "welcome_message": "Las manos también saben decir cosas.",
+    "completion_message": "Salió de ti y eso no se compra.",
+    "alternative": "Dibuja el detalle que te gustaría hacer."
+  },
+  {
+    "id": "mes-de-las-mujeres-m01",
+    "event_id": "mes-de-las-mujeres",
+    "order": 1,
+    "title": "Nombre que faltaba",
+    "description": "Conocer un aporte que quizá no te habían contado.",
+    "instructions": "Busca la historia de una mujer que haya aportado algo a tu región o a un tema que te interese. Escribe qué hizo, con la fuente.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "mes-de-las-mujeres-s01",
+    "welcome_message": "La historia tiene muchos capítulos sin nombre propio.",
+    "completion_message": "Un nombre más que ya no pasa de largo.",
+    "alternative": "Pregunta a alguien o piensa en una mujer de la que ya sepas algo."
+  },
+  {
+    "id": "mes-de-las-mujeres-m02",
+    "event_id": "mes-de-las-mujeres",
+    "order": 2,
+    "title": "Escuchar sin corregir",
+    "description": "Practicar una escucha que no compite.",
+    "instructions": "Invita a una mujer que quiera hacerlo a contarte algo importante para ella. Escucha sin interrumpir ni aconsejar si no lo pide.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "mes-de-las-mujeres-s02",
+    "welcome_message": "Hoy tu mejor aporte puede ser el silencio atento.",
+    "completion_message": "Escuchaste de verdad. Lo que oíste es de ella: cuídalo.",
+    "alternative": "Escucha un testimonio publicado y anota qué te hizo pensar."
+  },
+  {
+    "id": "mes-de-las-mujeres-m03",
+    "event_id": "mes-de-las-mujeres",
+    "order": 3,
+    "title": "Lo que di por hecho",
+    "description": "Revisar una idea aprendida sobre lo que alguien puede o debe hacer.",
+    "instructions": "Escribe una frase sobre roles de género que hayas oído y pregúntate de dónde viene y si todavía te convence.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "mes-de-las-mujeres-s03",
+    "welcome_message": "Algunas ideas se nos cuelan sin pedir permiso.",
+    "completion_message": "Mirarlo ya es moverlo un poco.",
+    "alternative": "Analiza una escena de una serie o canción en lugar de una experiencia propia."
+  },
+  {
+    "id": "mes-de-las-mujeres-m04",
+    "event_id": "mes-de-las-mujeres",
+    "order": 4,
+    "title": "Crédito a quien es",
+    "description": "Nombrar un aporte que merece reconocimiento.",
+    "instructions": "Reconoce de forma concreta el trabajo o la idea de una mujer: díselo o menciónalo donde corresponda, sin exponerla.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "mes-de-las-mujeres-s04",
+    "welcome_message": "Las buenas ideas tienen autora.",
+    "completion_message": "Pusiste el crédito en su lugar.",
+    "alternative": "Escribe el reconocimiento en privado."
+  },
+  {
+    "id": "mes-de-las-mujeres-m05",
+    "event_id": "mes-de-las-mujeres",
+    "order": 5,
+    "title": "Retrato sin molde",
+    "description": "Representar a alguien por lo que hace y piensa, no por cómo se ve.",
+    "instructions": "Crea un retrato simbólico de una mujer que admires, real o ficticia, usando solo objetos, colores o palabras.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "mes-de-las-mujeres-s05",
+    "welcome_message": "Olvida el parecido. Busca la esencia.",
+    "completion_message": "Un retrato que dice mucho más que una cara.",
+    "alternative": "Haz una lista de cinco símbolos y explica cada uno."
+  },
+  {
+    "id": "mes-de-las-mujeres-m06",
+    "event_id": "mes-de-las-mujeres",
+    "order": 6,
+    "title": "Voces que me formaron",
+    "description": "Reconocer influencias en tu historia.",
+    "instructions": "Recuerda una frase o enseñanza de una mujer que te haya marcado y escribe cómo la ves hoy, sea para quedarte con ella o soltarla.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "mes-de-las-mujeres-s06",
+    "welcome_message": "Algunas voces siguen sonando años después.",
+    "completion_message": "La escuchaste otra vez, ahora con tus oídos de hoy.",
+    "alternative": "Usa una frase de un libro, película o canción, con tus palabras."
+  },
+  {
+    "id": "mes-de-las-mujeres-m07",
+    "event_id": "mes-de-las-mujeres",
+    "order": 7,
+    "title": "Mirada de igualdad",
+    "description": "Observar quién aparece y quién no en lo cotidiano.",
+    "instructions": "Fíjate en nombres de calles, carteles o portadas cercanas y anota quiénes están representados, sin fotografiar personas.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "mes-de-las-mujeres-s07",
+    "welcome_message": "La ciudad cuenta historias. A veces les faltan protagonistas.",
+    "completion_message": "Ahora sabes mirar también lo que falta.",
+    "alternative": "Revisa los autores o artistas de tu casa o de tus listas."
+  },
+  {
+    "id": "pequeno-planeta-m01",
+    "event_id": "pequeno-planeta",
+    "order": 1,
+    "title": "Vecino verde",
+    "description": "Conocer a un ser vivo cercano.",
+    "instructions": "Elige una planta o árbol que veas con frecuencia, obsérvalo sin arrancar nada y describe tres rasgos.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "pequeno-planeta-s01",
+    "welcome_message": "Llevas tiempo pasando junto a alguien sin presentarte.",
+    "completion_message": "Ya no es «una mata». Ya la conoces.",
+    "alternative": "Usa una planta en una ventana o una foto tuya anterior."
+  },
+  {
+    "id": "pequeno-planeta-m02",
+    "event_id": "pequeno-planeta",
+    "order": 2,
+    "title": "Cielo en tres colores",
+    "description": "Hacer una pausa mirando hacia arriba.",
+    "instructions": "Mira el cielo unos minutos, sin mirar directo al sol, y escribe qué colores, formas y sensaciones encuentras.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "pequeno-planeta-s02",
+    "welcome_message": "Arriba hay función todos los días, y es gratis.",
+    "completion_message": "Guardaste un cielo que no se repite.",
+    "alternative": "Recuerda un cielo que te haya gustado y descríbelo."
+  },
+  {
+    "id": "pequeno-planeta-m03",
+    "event_id": "pequeno-planeta",
+    "order": 3,
+    "title": "Concierto escondido",
+    "description": "Descubrir la vida que se oye.",
+    "instructions": "En un lugar seguro, cierra los ojos un momento y anota los sonidos naturales que distingas.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "pequeno-planeta-s03",
+    "welcome_message": "El planeta suena, aunque el ruido disimule.",
+    "completion_message": "Escuchaste músicos que nunca cobran entrada.",
+    "alternative": "Si la audición no es una opción, registra movimientos o texturas."
+  },
+  {
+    "id": "pequeno-planeta-m04",
+    "event_id": "pequeno-planeta",
+    "order": 4,
+    "title": "Gota a gota",
+    "description": "Notar tu relación diaria con el agua.",
+    "instructions": "Durante un momento del día, anota cuándo usas agua y elige un cambio pequeño y realista, si cabe en tu situación.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "pequeno-planeta-s04",
+    "welcome_message": "El agua llega tan fácil que se nos olvida mirarla.",
+    "completion_message": "Viste el recorrido de cada gota un poco mejor.",
+    "alternative": "Escribe un recuerdo importante ligado al agua."
+  },
+  {
+    "id": "pequeno-planeta-m05",
+    "event_id": "pequeno-planeta",
+    "order": 5,
+    "title": "Paisaje de memoria",
+    "description": "Intercambiar conocimientos sobre la naturaleza.",
+    "instructions": "Pregunta a alguien de confianza qué planta, animal o paisaje recuerda de antes y qué ha cambiado.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "pequeno-planeta-s05",
+    "welcome_message": "Hay paisajes que solo viven en la memoria de la gente.",
+    "completion_message": "Ahora tú también guardas ese paisaje.",
+    "alternative": "Busca un relato o foto antigua de tu zona."
+  },
+  {
+    "id": "pequeno-planeta-m06",
+    "event_id": "pequeno-planeta",
+    "order": 6,
+    "title": "Arte que regresa",
+    "description": "Crear con lo que la naturaleza deja caer o lo que ibas a botar.",
+    "instructions": "Arma una composición con hojas ya caídas o material limpio reciclable, fotografíala y deja los elementos donde corresponda.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "pequeno-planeta-s06",
+    "welcome_message": "Nada nuevo, todo posible.",
+    "completion_message": "Tu obra fue pasajera. El recuerdo se queda.",
+    "alternative": "Dibuja la composición sin recoger nada."
+  },
+  {
+    "id": "pequeno-planeta-m07",
+    "event_id": "pequeno-planeta",
+    "order": 7,
+    "title": "Cinco minutos de cuidado",
+    "description": "Hacer algo concreto por tu entorno.",
+    "instructions": "Elige una acción segura: regar una planta, separar residuos o apagar lo que no usas. Cuenta qué hiciste.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "pequeno-planeta-s07",
+    "welcome_message": "No tienes que salvar el mundo hoy. Basta un pedacito.",
+    "completion_message": "Un rincón del planeta lo notó.",
+    "alternative": "Aprende cómo se separan los residuos donde vives y anótalo."
+  },
+  {
+    "id": "dia-del-libro-m01",
+    "event_id": "dia-del-libro",
+    "order": 1,
+    "title": "Primera frase",
+    "description": "Recordar el poder de un comienzo.",
+    "instructions": "Abre un texto que tengas o puedas leer gratis, copia para ti su primera frase y escribe qué esperas después.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 5,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 0
+    },
+    "sticker_id": "dia-del-libro-s01",
+    "welcome_message": "Toda historia empieza tocando la puerta.",
+    "completion_message": "Ya imaginaste un libro que quizá nadie ha escrito.",
+    "alternative": "Usa la primera escena de una historia que te hayan contado."
+  },
+  {
+    "id": "dia-del-libro-m02",
+    "event_id": "dia-del-libro",
+    "order": 2,
+    "title": "Final alternativo",
+    "description": "Jugar con lo que ya conoces.",
+    "instructions": "Elige una historia conocida y escribe en pocas líneas un final distinto.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 1
+    },
+    "sticker_id": "dia-del-libro-s02",
+    "welcome_message": "Hoy el narrador te presta el timón.",
+    "completion_message": "Ese final ahora existe, y es tuyo.",
+    "alternative": "Graba o dibuja el nuevo final."
+  },
+  {
+    "id": "dia-del-libro-m03",
+    "event_id": "dia-del-libro",
+    "order": 3,
+    "title": "Voz desconocida",
+    "description": "Encontrar un autor o autora nuevos para ti.",
+    "instructions": "Lee un fragmento, cuento o poema de alguien que no conocías, en casa, biblioteca o una fuente gratuita legal.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 2
+    },
+    "sticker_id": "dia-del-libro-s03",
+    "welcome_message": "Hay voces que no sabías que te estaban esperando.",
+    "completion_message": "Ya no es un desconocido del todo.",
+    "alternative": "Escucha un audiolibro o relato oral gratuito."
+  },
+  {
+    "id": "dia-del-libro-m04",
+    "event_id": "dia-del-libro",
+    "order": 4,
+    "title": "Recomiéndame algo",
+    "description": "Descubrir lecturas a través de otras personas.",
+    "instructions": "Pide o comparte una recomendación de relato y pregunta por qué fue importante.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 3
+    },
+    "sticker_id": "dia-del-libro-s04",
+    "welcome_message": "Detrás de cada recomendación hay una pequeña confesión.",
+    "completion_message": "Te llevaste una historia sobre la historia.",
+    "alternative": "Busca la recomendación de una biblioteca o recuerda una que te dieron."
+  },
+  {
+    "id": "dia-del-libro-m05",
+    "event_id": "dia-del-libro",
+    "order": 5,
+    "title": "Capítulo propio",
+    "description": "Mirar tu vida como relato.",
+    "instructions": "Escribe un momento de tu vida como si fuera un capítulo, con título. Elige uno que te resulte cómodo recordar.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 4
+    },
+    "sticker_id": "dia-del-libro-s05",
+    "welcome_message": "Tienes más capítulos de los que crees.",
+    "completion_message": "Capítulo guardado. La historia sigue.",
+    "alternative": "Cuenta un día corriente de esta semana."
+  },
+  {
+    "id": "dia-del-libro-m06",
+    "event_id": "dia-del-libro",
+    "order": 6,
+    "title": "Palabra inventada",
+    "description": "Darle nombre a algo que no lo tenía.",
+    "instructions": "Inventa una palabra para una sensación o detalle cotidiano, define su significado y úsala en una frase.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 5
+    },
+    "sticker_id": "dia-del-libro-s06",
+    "welcome_message": "El diccionario todavía tiene huecos.",
+    "completion_message": "Bienvenida al idioma, palabra nueva.",
+    "alternative": "Inventa un gesto o símbolo y explícalo."
+  },
+  {
+    "id": "dia-del-libro-m07",
+    "event_id": "dia-del-libro",
+    "order": 7,
+    "title": "Cuento a dos voces",
+    "description": "Construir una historia sin control total.",
+    "instructions": "Con alguien, inventen un relato alternando frases. Anoten la que más les gustó.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 6
+    },
+    "sticker_id": "dia-del-libro-s07",
+    "welcome_message": "Una frase tuya, una que no esperabas.",
+    "completion_message": "Juntos hicieron algo que ninguno habría escrito a solas.",
+    "alternative": "Alterna frases entre dos personajes que tú interpretes."
+  },
+  {
+    "id": "dia-de-las-madres-m01",
+    "event_id": "dia-de-las-madres",
+    "order": 1,
+    "title": "Cuidado recibido",
+    "description": "Reconocer un cuidado que te dejó algo, venga de quien venga.",
+    "instructions": "Escribe sobre alguien o algo que te haya cuidado: una persona, una mascota, un lugar o tú.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "dia-de-las-madres-s01",
+    "welcome_message": "El cuidado llega de muchas partes.",
+    "completion_message": "Le diste nombre a un abrigo invisible.",
+    "alternative": "Si no quieres mirar atrás, describe un cuidado que desearías darte."
+  },
+  {
+    "id": "dia-de-las-madres-m02",
+    "event_id": "dia-de-las-madres",
+    "order": 2,
+    "title": "Receta de la memoria",
+    "description": "Guardar un sabor, olor o costumbre querida sin necesidad de cocinar.",
+    "instructions": "Escribe la receta de un recuerdo: ingredientes, pasos y a qué sabe. Puede ser comida o un momento.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "dia-de-las-madres-s02",
+    "welcome_message": "Hay recuerdos que se preparan a fuego lento.",
+    "completion_message": "Ya puedes volver a servirlo cuando quieras.",
+    "alternative": "Inventa la receta de una tarde tranquila."
+  },
+  {
+    "id": "dia-de-las-madres-m03",
+    "event_id": "dia-de-las-madres",
+    "order": 3,
+    "title": "Gracias por cuidar",
+    "description": "Agradecer a una figura de cuidado que tú elijas.",
+    "instructions": "Agradece algo concreto a alguien que cuide a otros o te haya cuidado. Solo si quieres y te sientes a salvo.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "dia-de-las-madres-s03",
+    "welcome_message": "Tú decides quién merece estas gracias.",
+    "completion_message": "El gesto quedó hecho, a tu manera.",
+    "alternative": "Escribe la nota y consérvala."
+  },
+  {
+    "id": "dia-de-las-madres-m04",
+    "event_id": "dia-de-las-madres",
+    "order": 4,
+    "title": "Manos que sostienen",
+    "description": "Ver el cuidado que mantiene andando la vida diaria.",
+    "instructions": "Identifica una labor de cuidado de tu entorno que suele pasar desapercibida y escribe qué pasaría sin ella.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "dia-de-las-madres-s04",
+    "welcome_message": "Muchas cosas funcionan porque alguien se ocupa.",
+    "completion_message": "Hiciste visible un trabajo silencioso.",
+    "alternative": "Observa una tarea de tu propia casa, también si la haces tú."
+  },
+  {
+    "id": "dia-de-las-madres-m05",
+    "event_id": "dia-de-las-madres",
+    "order": 5,
+    "title": "Lo que heredo y elijo",
+    "description": "Decidir qué costumbres quieres conservar.",
+    "instructions": "Anota una costumbre aprendida que quieras mantener y, si te nace, una que prefieras cambiar.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "dia-de-las-madres-s05",
+    "welcome_message": "No todo lo heredado se queda. Tú escoges.",
+    "completion_message": "Hiciste tu propia herencia un poco más a tu medida.",
+    "alternative": "Habla de un hábito que aprendiste en cualquier lugar."
+  },
+  {
+    "id": "dia-de-las-madres-m06",
+    "event_id": "dia-de-las-madres",
+    "order": 6,
+    "title": "Flor sin florero",
+    "description": "Crear un detalle que dure.",
+    "instructions": "Haz una flor con papel o material que tengas y dedícasela a quien quieras, incluido tú.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "dia-de-las-madres-s06",
+    "welcome_message": "Esta flor no se marchita.",
+    "completion_message": "Floreció sin regarla.",
+    "alternative": "Dibújala si no quieres armarla."
+  },
+  {
+    "id": "dia-de-las-madres-m07",
+    "event_id": "dia-de-las-madres",
+    "order": 7,
+    "title": "Historia de antes",
+    "description": "Conocer la vida de alguien más allá de su rol.",
+    "instructions": "Pregunta a una persona mayor o cuidadora cómo era a tu edad. Respeta lo que no quiera contar.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "dia-de-las-madres-s07",
+    "welcome_message": "Antes de ser quien conoces, fue muchas cosas.",
+    "completion_message": "Descubriste una versión que no habías visto.",
+    "alternative": "Imagina cómo eras tú hace diez años y entrevístate."
+  },
+  {
+    "id": "sal-de-la-rutina-m01",
+    "event_id": "sal-de-la-rutina",
+    "order": 1,
+    "title": "Orden al revés",
+    "description": "Romper un automatismo pequeño.",
+    "instructions": "Cambia el orden de una rutina segura, como tu mañana, y anota qué notaste.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 5,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "sal-de-la-rutina-s01",
+    "welcome_message": "¿Y si hoy el paso dos va primero?",
+    "completion_message": "La rutina se sorprendió. Tú también.",
+    "alternative": "Cambia el lugar donde haces una pausa."
+  },
+  {
+    "id": "sal-de-la-rutina-m02",
+    "event_id": "sal-de-la-rutina",
+    "order": 2,
+    "title": "Esquina nueva",
+    "description": "Explorar un punto cercano con ojos curiosos.",
+    "instructions": "En un horario y lugar seguros, toma un desvío corto o mira una zona que no frecuentes. Registra un hallazgo.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "sal-de-la-rutina-s02",
+    "welcome_message": "La aventura puede quedar a una esquina.",
+    "completion_message": "Tu mapa acaba de crecer un poquito.",
+    "alternative": "Explora un cajón, un estante o la vista desde otra ventana."
+  },
+  {
+    "id": "sal-de-la-rutina-m03",
+    "event_id": "sal-de-la-rutina",
+    "order": 3,
+    "title": "Objeto con otra vida",
+    "description": "Imaginar usos imposibles para lo cotidiano.",
+    "instructions": "Elige un objeto de casa e inventa tres usos absurdos. Dibuja o fotografía tu favorito.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "sal-de-la-rutina-s03",
+    "welcome_message": "La cuchara no sabe que puede ser otra cosa.",
+    "completion_message": "Nunca volverás a verla igual.",
+    "alternative": "Hazlo solo con palabras."
+  },
+  {
+    "id": "sal-de-la-rutina-m04",
+    "event_id": "sal-de-la-rutina",
+    "order": 4,
+    "title": "Pregunta distinta",
+    "description": "Salir del «¿cómo vas?» de siempre.",
+    "instructions": "Haz a alguien una pregunta inusual y amable, como qué le dio risa esta semana.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "sal-de-la-rutina-s04",
+    "welcome_message": "Las respuestas automáticas están de vacaciones.",
+    "completion_message": "Apareció una conversación que no estaba en el libreto.",
+    "alternative": "Respóndela tú por escrito."
+  },
+  {
+    "id": "sal-de-la-rutina-m05",
+    "event_id": "sal-de-la-rutina",
+    "order": 5,
+    "title": "Primera vez mínima",
+    "description": "Probar algo nuevo sin gastar ni arriesgarte.",
+    "instructions": "Prueba algo seguro que no hayas hecho: otra postura para leer, otro género musical, escribir con la otra mano.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "sal-de-la-rutina-s05",
+    "welcome_message": "No tiene que ser enorme para ser la primera vez.",
+    "completion_message": "Ya tienes una primera vez más.",
+    "alternative": "Aprende cómo se saluda en otro idioma."
+  },
+  {
+    "id": "sal-de-la-rutina-m06",
+    "event_id": "sal-de-la-rutina",
+    "order": 6,
+    "title": "Color del día",
+    "description": "Usar un color como brújula para observar.",
+    "instructions": "Elige un color y encuentra cinco cosas que lo tengan. Haz una foto o una lista.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "sal-de-la-rutina-s06",
+    "welcome_message": "Hoy manda un color. Tú solo síguelo.",
+    "completion_message": "El mundo estaba más pintado de lo que parecía.",
+    "alternative": "Busca cinco texturas o formas."
+  },
+  {
+    "id": "sal-de-la-rutina-m07",
+    "event_id": "sal-de-la-rutina",
+    "order": 7,
+    "title": "Titular de un día corriente",
+    "description": "Encontrar lo noticioso en lo cotidiano.",
+    "instructions": "Escribe el titular y tres líneas de noticia sobre algo pequeño que pasó hoy.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "sal-de-la-rutina-s07",
+    "welcome_message": "Extra, extra: algo ocurrió y casi nadie lo cubre.",
+    "completion_message": "Primicia archivada.",
+    "alternative": "Haz un cartel dibujado de la noticia."
+  },
+  {
+    "id": "mes-de-las-aventuras-m01",
+    "event_id": "mes-de-las-aventuras",
+    "order": 1,
+    "title": "Brújula propia",
+    "description": "Elegir qué despierta tu curiosidad.",
+    "instructions": "Escribe tres preguntas que te gustaría explorar y escoge la que más te llame.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "mes-de-las-aventuras-s01",
+    "welcome_message": "Toda expedición empieza con un «¿y si…?».",
+    "completion_message": "Ya tienes norte. O algo parecido.",
+    "alternative": "Elige la pregunta de una lista que hagas de cosas que ves."
+  },
+  {
+    "id": "mes-de-las-aventuras-m02",
+    "event_id": "mes-de-las-aventuras",
+    "order": 2,
+    "title": "Expedición miniatura",
+    "description": "Mirar un espacio pequeño como territorio desconocido.",
+    "instructions": "Observa un metro cuadrado seguro y describe su relieve y habitantes sin tocar animales.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "mes-de-las-aventuras-s02",
+    "welcome_message": "Hoy eres gigante. Camina con cuidado.",
+    "completion_message": "Territorio cartografiado.",
+    "alternative": "Usa una foto tuya y amplíala."
+  },
+  {
+    "id": "mes-de-las-aventuras-m03",
+    "event_id": "mes-de-las-aventuras",
+    "order": 3,
+    "title": "Bitácora de explorador",
+    "description": "Narrar un trayecto o rato común como aventura.",
+    "instructions": "Cuenta una actividad cotidiana como entrada de bitácora, con un obstáculo y un hallazgo.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "mes-de-las-aventuras-s03",
+    "welcome_message": "Lavar la loza también tiene mares bravos.",
+    "completion_message": "La posteridad agradece tu informe.",
+    "alternative": "Haz la bitácora en viñetas."
+  },
+  {
+    "id": "mes-de-las-aventuras-m04",
+    "event_id": "mes-de-las-aventuras",
+    "order": 4,
+    "title": "Guía local",
+    "description": "Descubrir un lugar o historia a través de otra persona.",
+    "instructions": "Pide a alguien de confianza un dato curioso sobre un lugar cercano, o cuéntale uno tuyo.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "mes-de-las-aventuras-s04",
+    "welcome_message": "Cada quien tiene un mapa secreto.",
+    "completion_message": "Intercambiaste coordenadas invisibles.",
+    "alternative": "Busca el dato en una fuente gratuita."
+  },
+  {
+    "id": "mes-de-las-aventuras-m05",
+    "event_id": "mes-de-las-aventuras",
+    "order": 5,
+    "title": "Cazador de formas",
+    "description": "Encontrar figuras donde no las buscabas.",
+    "instructions": "Busca rostros o animales en nubes, paredes u objetos y regístralos sin fotografiar personas.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "mes-de-las-aventuras-s05",
+    "welcome_message": "Algo te está mirando desde una mancha.",
+    "completion_message": "Encontraste criaturas que no salen en ningún libro.",
+    "alternative": "Crea figuras con manchas dibujadas."
+  },
+  {
+    "id": "mes-de-las-aventuras-m06",
+    "event_id": "mes-de-las-aventuras",
+    "order": 6,
+    "title": "Sabor de lo desconocido",
+    "description": "Atreverte con algo nuevo desde tu propio ritmo.",
+    "instructions": "Dedica un rato a aprender algo que te intrigue con recursos gratuitos y anota lo primero que descubras.",
+    "category": "con-el-mundo",
+    "difficulty": "retadora",
+    "estimated_minutes": 25,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "mes-de-las-aventuras-s06",
+    "welcome_message": "Ser principiante también es aventura.",
+    "completion_message": "Diste el primer paso en territorio nuevo.",
+    "alternative": "Pide que alguien te enseñe algo o explora un tema en tu memoria."
+  },
+  {
+    "id": "mes-de-las-aventuras-m07",
+    "event_id": "mes-de-las-aventuras",
+    "order": 7,
+    "title": "Leyenda del lugar",
+    "description": "Inventar una historia para un sitio conocido.",
+    "instructions": "Crea una leyenda corta sobre un rincón u objeto cercano y dale un título.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "mes-de-las-aventuras-s07",
+    "welcome_message": "Ese poste sabe cosas. Cuéntalas.",
+    "completion_message": "Ahora ese lugar tiene leyenda.",
+    "alternative": "Cuéntala en un audio propio o con dibujos."
+  },
+  {
+    "id": "mes-de-la-creatividad-m01",
+    "event_id": "mes-de-la-creatividad",
+    "order": 1,
+    "title": "Garabato con destino",
+    "description": "Perderle el miedo a la hoja vacía.",
+    "instructions": "Haz un garabato sin pensar y conviértelo en algo reconocible o completamente nuevo.",
+    "category": "creatividad",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "mes-de-la-creatividad-s01",
+    "welcome_message": "La mejor obra de hoy empieza mal.",
+    "completion_message": "De un enredo salió una criatura.",
+    "alternative": "Hazlo con hilo o palabras sobre una mesa."
+  },
+  {
+    "id": "mes-de-la-creatividad-m02",
+    "event_id": "mes-de-la-creatividad",
+    "order": 2,
+    "title": "Encuadre secreto",
+    "description": "Usar la fotografía para cambiar la escala.",
+    "instructions": "Fotografía tres detalles muy de cerca, sin personas, y ponles títulos engañosos.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "mes-de-la-creatividad-s02",
+    "welcome_message": "Acércate hasta que deje de ser lo que es.",
+    "completion_message": "Tres mundos nuevos en tu galería.",
+    "alternative": "Encuadra con los dedos y describe lo que ves."
+  },
+  {
+    "id": "mes-de-la-creatividad-m03",
+    "event_id": "mes-de-la-creatividad",
+    "order": 3,
+    "title": "Canción de cocina",
+    "description": "Explorar ritmo y sonido con lo que hay.",
+    "instructions": "Crea un ritmo corto con objetos seguros o con tu voz y ponle nombre.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "mes-de-la-creatividad-s03",
+    "welcome_message": "Una tapa puede ser platillo. Hoy lo es.",
+    "completion_message": "Estreno mundial, público exclusivo.",
+    "alternative": "Escribe el ritmo con símbolos si no puedes hacer ruido."
+  },
+  {
+    "id": "mes-de-la-creatividad-m04",
+    "event_id": "mes-de-la-creatividad",
+    "order": 4,
+    "title": "Color de un ánimo",
+    "description": "Expresar cómo estás sin explicarlo todo.",
+    "instructions": "Elige colores y formas para representar tu ánimo, sin que tenga que ser bonito.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "mes-de-la-creatividad-s04",
+    "welcome_message": "No necesitas la palabra exacta. Prueba un color.",
+    "completion_message": "Lo dijiste en otro idioma.",
+    "alternative": "Ordena objetos por color."
+  },
+  {
+    "id": "mes-de-la-creatividad-m05",
+    "event_id": "mes-de-la-creatividad",
+    "order": 5,
+    "title": "Obra por turnos",
+    "description": "Crear algo compartido sin plan.",
+    "instructions": "Haz un dibujo, poema o collage por turnos con otra persona.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "mes-de-la-creatividad-s05",
+    "welcome_message": "Dos imaginaciones, cero instrucciones.",
+    "completion_message": "La obra tiene dos padres y ningún manual.",
+    "alternative": "Alterna turnos entre tu mano dominante y la otra."
+  },
+  {
+    "id": "mes-de-la-creatividad-m06",
+    "event_id": "mes-de-la-creatividad",
+    "order": 6,
+    "title": "Collage de sobras",
+    "description": "Darles una historia nueva a retazos.",
+    "instructions": "Arma un collage con empaques o papeles que ya ibas a desechar y titúlalo.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 25,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "mes-de-la-creatividad-s06",
+    "welcome_message": "Lo que sobra hoy, protagoniza.",
+    "completion_message": "Basura ascendida a obra.",
+    "alternative": "Haz un collage de palabras copiadas."
+  },
+  {
+    "id": "mes-de-la-creatividad-m07",
+    "event_id": "mes-de-la-creatividad",
+    "order": 7,
+    "title": "Poema encontrado",
+    "description": "Descubrir un poema escondido en otras palabras.",
+    "instructions": "Toma palabras de etiquetas, avisos o textos propios y ordénalas en unas líneas tuyas.",
+    "category": "contigo-mismo",
+    "difficulty": "retadora",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "mes-de-la-creatividad-s07",
+    "welcome_message": "El poema ya está por ahí, desarmado.",
+    "completion_message": "Lo encontraste entre el ruido.",
+    "alternative": "Elige diez palabras que recuerdes."
+  },
+  {
+    "id": "amor-y-amistad-m01",
+    "event_id": "amor-y-amistad",
+    "order": 1,
+    "title": "Compañías",
+    "description": "Reconocer qué te hace sentir acompañado.",
+    "instructions": "Anota tres presencias que te acompañen: personas, animales, obras o hábitos.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 0
+    },
+    "sticker_id": "amor-y-amistad-s01",
+    "welcome_message": "Acompañar tiene muchas formas.",
+    "completion_message": "Tu lista de compañía ya existe.",
+    "alternative": "Escribe qué tipo de compañía te gustaría encontrar."
+  },
+  {
+    "id": "amor-y-amistad-m02",
+    "event_id": "amor-y-amistad",
+    "order": 2,
+    "title": "Dulce secreto",
+    "description": "Dar un detalle sin costo, al estilo del amigo secreto.",
+    "instructions": "Deja a alguien un dibujo o nota amable que no le incomode, o entrégalo de frente.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 1
+    },
+    "sticker_id": "amor-y-amistad-s02",
+    "welcome_message": "Misión discreta. Disimula.",
+    "completion_message": "Operación detalle completada.",
+    "alternative": "Prepara el detalle y guárdalo para después."
+  },
+  {
+    "id": "amor-y-amistad-m03",
+    "event_id": "amor-y-amistad",
+    "order": 3,
+    "title": "Álbum imaginario",
+    "description": "Convertir momentos compartidos en colección.",
+    "instructions": "Diseña las láminas de tres momentos que compartiste con alguien, con título para cada una.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 2
+    },
+    "sticker_id": "amor-y-amistad-s03",
+    "welcome_message": "Hay recuerdos que merecen ser lámina.",
+    "completion_message": "Tres láminas que no se repiten.",
+    "alternative": "Usa momentos con una mascota, un lugar o contigo."
+  },
+  {
+    "id": "amor-y-amistad-m04",
+    "event_id": "amor-y-amistad",
+    "order": 4,
+    "title": "Te escucho",
+    "description": "Dar presencia sin prisa.",
+    "instructions": "Pregunta a alguien cómo ha estado y dedica unos minutos a escuchar.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 3
+    },
+    "sticker_id": "amor-y-amistad-s04",
+    "welcome_message": "El mejor detalle cabe en un rato.",
+    "completion_message": "Estuviste ahí. Eso se nota.",
+    "alternative": "Escribe lo que te gustaría contar si alguien te preguntara."
+  },
+  {
+    "id": "amor-y-amistad-m05",
+    "event_id": "amor-y-amistad",
+    "order": 5,
+    "title": "Lugar de encuentros",
+    "description": "Recordar espacios que unen.",
+    "instructions": "Describe o fotografía, sin personas, un lugar donde hayas compartido algo bueno.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 4
+    },
+    "sticker_id": "amor-y-amistad-s05",
+    "welcome_message": "Los lugares también guardan conversaciones.",
+    "completion_message": "Ese sitio ya tiene placa en tu memoria.",
+    "alternative": "Dibuja el lugar de memoria."
+  },
+  {
+    "id": "amor-y-amistad-m06",
+    "event_id": "amor-y-amistad",
+    "order": 6,
+    "title": "La amistad que soy",
+    "description": "Mirar cómo acompañas tú.",
+    "instructions": "Escribe un gesto que sueles tener con otros y uno que quieras ofrecerte a ti.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 5
+    },
+    "sticker_id": "amor-y-amistad-s06",
+    "welcome_message": "Tú también eres compañía para alguien, empezando por ti.",
+    "completion_message": "Te miraste con buenos ojos.",
+    "alternative": "Piensa en cómo cuidas una planta, mascota u objeto querido."
+  },
+  {
+    "id": "amor-y-amistad-m07",
+    "event_id": "amor-y-amistad",
+    "order": 7,
+    "title": "Vale por un momento",
+    "description": "Crear una invitación sin dinero.",
+    "instructions": "Haz un vale dibujado por un rato compartido gratis. Entregarlo es opcional.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "consecutiva",
+      "day_offset": 6
+    },
+    "sticker_id": "amor-y-amistad-s07",
+    "welcome_message": "Se aceptan pagos en tiempo y risas.",
+    "completion_message": "Vale emitido. No vence en tu recuerdo.",
+    "alternative": "Hazte el vale a ti."
+  },
+  {
+    "id": "halloween-m01",
+    "event_id": "halloween",
+    "order": 1,
+    "title": "Disfraz de cajón",
+    "description": "Transformarte con lo que ya hay.",
+    "instructions": "Crea un personaje con prendas u objetos de casa, sin comprar nada. Foto solo si quieres.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "halloween-s01",
+    "welcome_message": "El cajón tiene identidades secretas.",
+    "completion_message": "El personaje existió. Puede volver.",
+    "alternative": "Diseña el disfraz en papel."
+  },
+  {
+    "id": "halloween-m02",
+    "event_id": "halloween",
+    "order": 2,
+    "title": "Cosa rara mía",
+    "description": "Celebrar una rareza propia.",
+    "instructions": "Escribe sobre un gusto o manía inofensiva que te haga único.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "halloween-s02",
+    "welcome_message": "Todos tenemos un pequeño monstruo simpático.",
+    "completion_message": "Tu rareza fue bien recibida.",
+    "alternative": "Inventa la rareza de un personaje."
+  },
+  {
+    "id": "halloween-m03",
+    "event_id": "halloween",
+    "order": 3,
+    "title": "Sombra misteriosa",
+    "description": "Jugar con luz y sombra.",
+    "instructions": "Encuentra o crea una sombra extraña, fotografíala y ponle nombre.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "halloween-s03",
+    "welcome_message": "Hay criaturas que solo salen con buena luz.",
+    "completion_message": "Capturada. No muerde.",
+    "alternative": "Dibuja una sombra imaginaria."
+  },
+  {
+    "id": "halloween-m04",
+    "event_id": "halloween",
+    "order": 4,
+    "title": "Relato de miedo suave",
+    "description": "Compartir historias de misterio con consentimiento.",
+    "instructions": "Cuenta o escucha una historia misteriosa, del nivel que la otra persona disfrute.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "halloween-s04",
+    "welcome_message": "Apaga el drama, enciende el suspenso.",
+    "completion_message": "Nadie supo el final como se esperaba.",
+    "alternative": "Escribe tú una historia de dos líneas."
+  },
+  {
+    "id": "halloween-m05",
+    "event_id": "halloween",
+    "order": 5,
+    "title": "Criatura del barrio",
+    "description": "Inventar un ser que explique un pequeño enigma.",
+    "instructions": "Inventa la criatura culpable de algo cotidiano, como las medias perdidas, y dibújala o descríbela.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "halloween-s05",
+    "welcome_message": "Alguien se está llevando las medias. Investiga.",
+    "completion_message": "Caso resuelto. Más o menos.",
+    "alternative": "Constrúyela con objetos."
+  },
+  {
+    "id": "halloween-m06",
+    "event_id": "halloween",
+    "order": 6,
+    "title": "Pista oculta",
+    "description": "Explorar siguiendo señales.",
+    "instructions": "En un espacio seguro, busca tres «pistas» curiosas y únelas en un misterio. No entres a sitios privados.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "halloween-s06",
+    "welcome_message": "Detective, el caso está a la vista.",
+    "completion_message": "Ataste cabos que nadie sabía que existían.",
+    "alternative": "Usa tres objetos de una habitación."
+  },
+  {
+    "id": "halloween-m07",
+    "event_id": "halloween",
+    "order": 7,
+    "title": "Valentía pequeñita",
+    "description": "Atreverte a algo distinto y seguro.",
+    "instructions": "Elige algo que te dé un poco de pena pero no riesgo, como bailar a solas. Puedes parar cuando quieras.",
+    "category": "contigo-mismo",
+    "difficulty": "retadora",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "halloween-s07",
+    "welcome_message": "El valor no siempre hace ruido.",
+    "completion_message": "Te atreviste. El fantasma quedó impresionado.",
+    "alternative": "Escribe qué harías si te diera menos pena."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m01",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 1,
+    "title": "Tres estaciones tuyas",
+    "description": "Ordenar el año sin juzgarlo.",
+    "instructions": "Divide el año en tres etapas y pon un nombre a cada una.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s01",
+    "welcome_message": "Tu año tuvo capítulos, aunque no lo notaras.",
+    "completion_message": "Ya tiene índice.",
+    "alternative": "Describe solo un mes que recuerdes bien."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m02",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 2,
+    "title": "Museo del año",
+    "description": "Exhibir objetos o recuerdos significativos.",
+    "instructions": "Escoge tres objetos o fotos del año y escribe la ficha de museo de cada uno.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s02",
+    "welcome_message": "Las puertas del museo están abiertas. Entrada libre.",
+    "completion_message": "Exposición inaugurada.",
+    "alternative": "Inventa las fichas de tres recuerdos sin objeto."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m03",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 3,
+    "title": "Avance invisible",
+    "description": "Reconocer un progreso que nadie aplaudió.",
+    "instructions": "Escribe algo que hoy te cueste un poco menos, aunque sea pequeño.",
+    "category": "contigo-mismo",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s03",
+    "welcome_message": "No todo avance hace ruido.",
+    "completion_message": "Ahora sí quedó visto.",
+    "alternative": "Reconoce algo que intentaste, haya salido o no."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m04",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 4,
+    "title": "Deuda de gracias",
+    "description": "Agradecer algo que quedó sin decir.",
+    "instructions": "Agradece a alguien una ayuda del año, o escribe la nota si prefieres no enviarla.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s04",
+    "welcome_message": "Las gracias atrasadas también llegan bien.",
+    "completion_message": "Cuenta saldada, sin intereses.",
+    "alternative": "Agradece en privado a una obra, lugar o a ti."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m05",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 5,
+    "title": "Soltar con calma",
+    "description": "Dar cierre a algo pequeño que ya no necesitas cargar.",
+    "instructions": "Escribe una preocupación menor o hábito que quieras dejar. Puedes tachar o romper la hoja.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s05",
+    "welcome_message": "No hay que cargarlo todo hasta diciembre.",
+    "completion_message": "Un poco más ligero. Vas bien.",
+    "alternative": "Si no quieres soltar nada, anota qué necesita más tiempo."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m06",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 6,
+    "title": "Vuelve a mirar",
+    "description": "Comprobar cómo cambió un lugar y cómo cambiaste tú.",
+    "instructions": "Observa un sitio habitual y escribe qué cambió desde que empezó el año.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s06",
+    "welcome_message": "El mismo lugar, otra mirada.",
+    "completion_message": "Notaste el paso del tiempo sin que te atropellara.",
+    "alternative": "Compara dos fotos o recuerdos."
+  },
+  {
+    "id": "antes-de-cerrar-el-ano-m07",
+    "event_id": "antes-de-cerrar-el-ano",
+    "order": 7,
+    "title": "Lo que aprendimos",
+    "description": "Reconocer aprendizajes que vinieron de otros.",
+    "instructions": "Conversa con alguien sobre algo que cada uno aprendió este año.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-s07",
+    "welcome_message": "Se aprende doble cuando se cuenta.",
+    "completion_message": "Dos lecciones en un solo rato.",
+    "alternative": "Escribe qué te enseñó un libro, video o situación."
+  },
+  {
+    "id": "navidad-m01",
+    "event_id": "navidad",
+    "order": 1,
+    "title": "Luz de diciembre",
+    "description": "Crear tu propio ambiente, con o sin tradición.",
+    "instructions": "Arma con lo que tengas un rincón acogedor y cuenta qué lo hace tuyo.",
+    "category": "creatividad",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 1
+    },
+    "sticker_id": "navidad-s01",
+    "welcome_message": "No necesitas adornos comprados para sentirte en casa.",
+    "completion_message": "Ese rincón ya abriga.",
+    "alternative": "Describe o dibuja tu rincón ideal."
+  },
+  {
+    "id": "navidad-m02",
+    "event_id": "navidad",
+    "order": 2,
+    "title": "Mensaje sin fecha",
+    "description": "Acercar cariño sin protocolo.",
+    "instructions": "Envía o di un buen deseo a alguien con quien te sientas a gusto.",
+    "category": "con-los-demas",
+    "difficulty": "facil",
+    "estimated_minutes": 10,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 2
+    },
+    "sticker_id": "navidad-s02",
+    "welcome_message": "Un buen deseo no necesita temporada.",
+    "completion_message": "Salió un poco de calidez.",
+    "alternative": "Escríbele un deseo a tu yo futuro."
+  },
+  {
+    "id": "navidad-m03",
+    "event_id": "navidad",
+    "order": 3,
+    "title": "Mi manera",
+    "description": "Decidir cómo quieres vivir estas fechas.",
+    "instructions": "Escribe qué quieres hacer, evitar y cuidar en diciembre. Celebrar no es obligatorio.",
+    "category": "contigo-mismo",
+    "difficulty": "media",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 3
+    },
+    "sticker_id": "navidad-s03",
+    "welcome_message": "Diciembre no trae un solo libreto.",
+    "completion_message": "Ya tienes tu propia versión.",
+    "alternative": "Elige una sola cosa que te dé calma."
+  },
+  {
+    "id": "navidad-m04",
+    "event_id": "navidad",
+    "order": 4,
+    "title": "Favor anónimo",
+    "description": "Hacer un bien discreto en tu entorno.",
+    "instructions": "Haz algo pequeño y seguro por un espacio compartido, como ordenar o sostener una puerta.",
+    "category": "con-el-mundo",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 4
+    },
+    "sticker_id": "navidad-s04",
+    "welcome_message": "La bondad no firma.",
+    "completion_message": "Alguien tendrá un día un poquito mejor.",
+    "alternative": "Haz un favor a una planta, mascota o a tu yo de mañana."
+  },
+  {
+    "id": "navidad-m05",
+    "event_id": "navidad",
+    "order": 5,
+    "title": "Saber compartido",
+    "description": "Regalar algo que sabes.",
+    "instructions": "Enseña a alguien algo sencillo que sepas hacer o compartan una historia.",
+    "category": "con-los-demas",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 5
+    },
+    "sticker_id": "navidad-s05",
+    "welcome_message": "El mejor regalo quizá ya lo tienes aprendido.",
+    "completion_message": "Lo compartiste y no se gastó.",
+    "alternative": "Escribe el instructivo para quien lo necesite."
+  },
+  {
+    "id": "navidad-m06",
+    "event_id": "navidad",
+    "order": 6,
+    "title": "Postal que no viaja",
+    "description": "Ilustrar un recuerdo agradable del año.",
+    "instructions": "Dibuja una postal de un momento del año y escribe al reverso a quién o por qué la harías.",
+    "category": "creatividad",
+    "difficulty": "media",
+    "estimated_minutes": 20,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 6
+    },
+    "sticker_id": "navidad-s06",
+    "welcome_message": "Hay postales que solo necesitan existir.",
+    "completion_message": "Llegó a destino: tu memoria.",
+    "alternative": "Haz la postal con palabras."
+  },
+  {
+    "id": "navidad-m07",
+    "event_id": "navidad",
+    "order": 7,
+    "title": "Brillo encontrado",
+    "description": "Mirar las luces y detalles del entorno.",
+    "instructions": "Desde un lugar seguro, encuentra un reflejo o luz que te guste y regístralo sin fotografiar personas.",
+    "category": "con-el-mundo",
+    "difficulty": "facil",
+    "estimated_minutes": 15,
+    "appearance_rule": {
+      "type": "mensual",
+      "slot": 7
+    },
+    "sticker_id": "navidad-s07",
+    "welcome_message": "Algo brilla cerca. Búscalo sin afán.",
+    "completion_message": "Cerraste con un destello guardado.",
+    "alternative": "Observa la luz natural dentro de casa."
+  }
+]

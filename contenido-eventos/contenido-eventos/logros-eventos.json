@@ -1,0 +1,171 @@
+[
+  {
+    "id": "logro-nuevo-comienzo",
+    "event_id": "nuevo-comienzo",
+    "nombre": "La primera semana",
+    "descripcion": "Completaste las siete experiencias de «Un nuevo comienzo».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "nuevo-comienzo",
+      "cantidad": 7
+    },
+    "sticker_id": "nuevo-comienzo-final",
+    "mensaje_celebracion": "Cruzaste siete puertas pequeñas y el año ya tiene huellas tuyas."
+  },
+  {
+    "id": "logro-san-valentin",
+    "event_id": "san-valentin",
+    "nombre": "Querer en plural",
+    "descripcion": "Completaste las siete experiencias de «San Valentín».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "san-valentin",
+      "cantidad": 7
+    },
+    "sticker_id": "san-valentin-final",
+    "mensaje_celebracion": "Encontraste siete maneras de dar cariño, y ninguna pedía pareja."
+  },
+  {
+    "id": "logro-mes-de-las-mujeres",
+    "event_id": "mes-de-las-mujeres",
+    "nombre": "Oído atento",
+    "descripcion": "Completaste las siete experiencias de «Mes de las mujeres».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "mes-de-las-mujeres",
+      "cantidad": 7
+    },
+    "sticker_id": "mes-de-las-mujeres-final",
+    "mensaje_celebracion": "Te detuviste a escuchar historias y aportes que suelen pasar de largo."
+  },
+  {
+    "id": "logro-pequeno-planeta",
+    "event_id": "pequeno-planeta",
+    "nombre": "Vecino del planeta",
+    "descripcion": "Completaste las siete experiencias de «Nuestro pequeño planeta».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "pequeno-planeta",
+      "cantidad": 7
+    },
+    "sticker_id": "pequeno-planeta-final",
+    "mensaje_celebracion": "Miraste de cerca, cuidaste algo y descubriste que la naturaleza también vive al lado."
+  },
+  {
+    "id": "logro-dia-del-libro",
+    "event_id": "dia-del-libro",
+    "nombre": "Entre líneas",
+    "descripcion": "Completaste las siete experiencias de «Día del libro».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "dia-del-libro",
+      "cantidad": 7
+    },
+    "sticker_id": "dia-del-libro-final",
+    "mensaje_celebracion": "Leíste, imaginaste y terminaste siendo también quien narra."
+  },
+  {
+    "id": "logro-dia-de-las-madres",
+    "event_id": "dia-de-las-madres",
+    "nombre": "Hilo de cuidado",
+    "descripcion": "Completaste las siete experiencias de «Día de las madres».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "dia-de-las-madres",
+      "cantidad": 7
+    },
+    "sticker_id": "dia-de-las-madres-final",
+    "mensaje_celebracion": "Reconociste el cuidado que has recibido, dado y elegido."
+  },
+  {
+    "id": "logro-sal-de-la-rutina",
+    "event_id": "sal-de-la-rutina",
+    "nombre": "Desvío feliz",
+    "descripcion": "Completaste las siete experiencias de «Sal de la rutina».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "sal-de-la-rutina",
+      "cantidad": 7
+    },
+    "sticker_id": "sal-de-la-rutina-final",
+    "mensaje_celebracion": "Cambiaste siete cosas pequeñas y el mes dejó de parecerse a sí mismo."
+  },
+  {
+    "id": "logro-mes-de-las-aventuras",
+    "event_id": "mes-de-las-aventuras",
+    "nombre": "Expedición cotidiana",
+    "descripcion": "Completaste las siete experiencias de «Mes de las aventuras».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "mes-de-las-aventuras",
+      "cantidad": 7
+    },
+    "sticker_id": "mes-de-las-aventuras-final",
+    "mensaje_celebracion": "Exploraste sin irte lejos y volviste con siete hallazgos."
+  },
+  {
+    "id": "logro-mes-de-la-creatividad",
+    "event_id": "mes-de-la-creatividad",
+    "nombre": "Manos inventoras",
+    "descripcion": "Completaste las siete experiencias de «Mes de la creatividad».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "mes-de-la-creatividad",
+      "cantidad": 7
+    },
+    "sticker_id": "mes-de-la-creatividad-final",
+    "mensaje_celebracion": "Hiciste cosas que antes no existían, sin pedirle permiso a la perfección."
+  },
+  {
+    "id": "logro-amor-y-amistad",
+    "event_id": "amor-y-amistad",
+    "nombre": "Amistad con memoria",
+    "descripcion": "Completaste las siete experiencias de «Amor y Amistad».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "amor-y-amistad",
+      "cantidad": 7
+    },
+    "sticker_id": "amor-y-amistad-final",
+    "mensaje_celebracion": "Guardaste siete detalles sobre la compañía que te sostiene."
+  },
+  {
+    "id": "logro-halloween",
+    "event_id": "halloween",
+    "nombre": "Guardián del misterio",
+    "descripcion": "Completaste las siete experiencias de «Halloween».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "halloween",
+      "cantidad": 7
+    },
+    "sticker_id": "halloween-final",
+    "mensaje_celebracion": "Seguiste pistas, te transformaste y le diste la bienvenida a lo raro."
+  },
+  {
+    "id": "logro-antes-de-cerrar-el-ano",
+    "event_id": "antes-de-cerrar-el-ano",
+    "nombre": "Lo que se queda",
+    "descripcion": "Completaste las siete experiencias de «Antes de cerrar el año».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "antes-de-cerrar-el-ano",
+      "cantidad": 7
+    },
+    "sticker_id": "antes-de-cerrar-el-ano-final",
+    "mensaje_celebracion": "Miraste el año con honestidad y escogiste qué llevar contigo."
+  },
+  {
+    "id": "logro-navidad",
+    "event_id": "navidad",
+    "nombre": "Luz compartida",
+    "descripcion": "Completaste las siete experiencias de «Navidad».",
+    "condicion_desbloqueo": {
+      "tipo": "misiones_completadas_en_una_edicion",
+      "event_id": "navidad",
+      "cantidad": 7
+    },
+    "sticker_id": "navidad-final",
+    "mensaje_celebracion": "Cerraste diciembre repartiendo gestos a tu manera."
+  }
+]
